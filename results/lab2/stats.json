@@ -1,0 +1,13 @@
+{
+  "dataset": "DS8.txt",
+  "sha256": "5bf94ae88b464047270bbad9a17285790b52a9401e0912443c6dab09d845645d",
+  "point_count": 42817,
+  "unique_point_count": 42817,
+  "min_x": 88,
+  "max_x": 654,
+  "min_y": 78,
+  "max_y": 456,
+  "canvas_width": 960,
+  "canvas_height": 540,
+  "origin": "bottom_left"
+}
